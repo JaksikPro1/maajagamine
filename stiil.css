@@ -93,6 +93,7 @@
   --mint: #7FD4C1;
   --serv: rgba(169, 196, 180, 0.18);
   --serv-tugev: rgba(169, 196, 180, 0.34);
+  --pais-korgus: 78px;
   --raadius: 4px;
   --laius: 1220px;
   --vahe: clamp(4rem, 9vw, 7.5rem);
@@ -104,7 +105,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 90px;
+  scroll-padding-top: calc(var(--pais-korgus) + 12px);
   background: var(--sysi);
 }
 
@@ -212,17 +213,16 @@ html.js .silt .tapp { animation: pulss 2.6s ease-out infinite; }
 .logo {
   display: inline-flex;
   align-items: center;
-  gap: 0.55rem;
-  color: var(--luu);
-  text-decoration: none;
-  font-family: "Space Grotesk", sans-serif;
-  font-weight: 700;
-  font-size: 1.05rem;
-  letter-spacing: -0.02em;
   min-height: 44px;
+  text-decoration: none;
 }
-.logo:hover .logo-mark { transform: rotate(90deg); }
-.logo-mark { flex: none; transition: transform 700ms cubic-bezier(0.2, 0.8, 0.2, 1); }
+.logo-pilt {
+  width: auto;
+  height: 50px;
+  transition: height 400ms cubic-bezier(0.2, 0.8, 0.2, 1), opacity 300ms ease;
+}
+.logo:hover .logo-pilt { opacity: 0.72; }
+.pais.kitsam .logo-pilt { height: 42px; }
 
 .menuu-nupp {
   display: inline-flex;
@@ -312,8 +312,8 @@ html.js .silt .tapp { animation: pulss 2.6s ease-out infinite; }
   min-height: 100svh;
   display: flex;
   align-items: flex-end;
-  padding: 8rem 0 3.5rem;
-  margin-top: -78px;
+  padding: calc(var(--pais-korgus) + 3rem) 0 3.5rem;
+  margin-top: calc(-1 * var(--pais-korgus));
   overflow: hidden;
   isolation: isolate;
 }
@@ -731,6 +731,9 @@ html.js .ilmu.nahtav { opacity: 1; transform: none; }
 }
 
 @media (min-width: 768px) {
+  :root { --pais-korgus: 88px; }
+  .logo-pilt { height: 60px; }
+  .pais.kitsam .logo-pilt { height: 46px; }
   .menuu-nupp { display: none; }
   .kaardid { grid-template-columns: repeat(2, 1fr); }
   .galerii { grid-template-columns: repeat(2, 1fr); }
@@ -741,7 +744,9 @@ html.js .ilmu.nahtav { opacity: 1; transform: none; }
 }
 
 @media (min-width: 1024px) {
+  :root { --pais-korgus: 92px; }
   body { font-size: 18px; }
+  .logo-pilt { height: 64px; }
   .kaardid { grid-template-columns: repeat(3, 1fr); }
   .galerii { grid-template-columns: repeat(4, 1fr); }
   .hero { padding-bottom: 5rem; }

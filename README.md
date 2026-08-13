@@ -22,6 +22,30 @@ Jaluses on nimi, registrikood 16016227, asukoht Tartu ning telefon ja e-post.
 Sama info on ka `404.html` jaluses ja JSON-LD plokis. Kui klient muutub
 käibemaksukohustuslaseks, lisa KMKR number registrikoodi rea järele.
 
+## 2.1 Logo ja ikoonid
+
+Kliendi logo (statiiv, kiri MAAJAGAMINE ja Eesti kaardi kontuur) on
+pildifailist vektoriks tehtud, ehk see on nüüd terav igas suuruses ja kaalub
+11 KB. Failid:
+
+| Fail | Mida sisaldab | Kus kasutusel |
+|---|---|---|
+| `logo-maajagamine.svg` | statiiv koos kirjaga, luuvalge | päis ja 404 leht |
+| `favicon.svg` | ainult statiiv tumerohelisel ruudul | brauseri sakk |
+| `favicon.ico` | sama, 16, 32 ja 48 px | vanemad brauserid |
+| `apple-touch-icon.png` | sama, 180 px | iOS avaekraan |
+| `ikoon-192.png`, `ikoon-512.png` | sama | manifest |
+| `jagamispilt-maajagamine.jpg` | logo koos kaardi kontuuriga, 1200x630 | og:image |
+
+Kaardi kontuur on jäetud ainult jagamispildile, sest päises oleks see paari
+halli kriipsuna nagunii nähtamatu ja lisaks 44 KB. Logo värv on failis sees
+(`fill="#EDEBE3"`). Kui tausta värv kunagi muutub, tuleb see väärtus
+`logo-maajagamine.svg` failis üle kirjutada.
+
+Päises on logo 64 px kõrge, kerimisel kahaneb 46 px peale. Kõrgused on
+`stiil.css` reeglis `.logo-pilt`, päise kogukõrgus tuleb muutujast
+`--pais-korgus`, mida kasutab ka hero ülemine polsterdus.
+
 ## 3. Pildid
 
 Kliendi üheksa fotot on töödeldud: WebP, kirjeldavad failinimed, kõik alla

@@ -20,7 +20,8 @@ Tegija: Veebikask OÜ. Pakett 01. Puhas HTML, CSS ja JS, majutus Vercelis.
 - Tegutsenud alates: teadmata, ära leiuta
 - Töötajaid: teadmata, ära leiuta
 - Sihtklient: eraklient ja ehitaja
-- Logo: ei olnud, tehtud on ringi ja ristiga piirimärgi kujutis
+- Logo: kliendi oma, statiiv ja kiri MAAJAGAMINE Eesti kaardi taustal.
+  Vektoriseeritud failiks logo-maajagamine.svg, ikoonidel ainult statiiv
 - Värvid: süsi #0B1F16, pind #10291D, luuvalge #EDEBE3, hall #A9C4B4,
   mõõdistusoranž #FF7A45, mündiroheline #7FD4C1
 - Klientide tagasiside: ei ole, ära leiuta
