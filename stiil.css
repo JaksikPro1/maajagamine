@@ -1,0 +1,769 @@
+/* Maajagamine OÜ, stiil.css */
+
+/* ---------- Fondid ---------- */
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fondid/space-grotesk-latin-500-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fondid/space-grotesk-latin-ext-500-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fondid/space-grotesk-latin-700-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fondid/space-grotesk-latin-ext-700-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fondid/inter-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fondid/inter-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fondid/inter-latin-600-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fondid/inter-latin-ext-600-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Space Mono";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fondid/space-mono-latin-700-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Space Mono";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fondid/space-mono-latin-ext-700-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* ---------- Muutujad ---------- */
+:root {
+  --sysi: #0B1F16;
+  --pind: #10291D;
+  --pind-hele: #16362A;
+  --luu: #EDEBE3;
+  --hall: #A9C4B4;
+  --oranz: #FF7A45;
+  --mint: #7FD4C1;
+  --serv: rgba(169, 196, 180, 0.18);
+  --serv-tugev: rgba(169, 196, 180, 0.34);
+  --raadius: 4px;
+  --laius: 1220px;
+  --vahe: clamp(4rem, 9vw, 7.5rem);
+  --kiirus: 600ms;
+}
+
+/* ---------- Alus ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+  background: var(--sysi);
+}
+
+body {
+  margin: 0;
+  background: var(--sysi);
+  color: var(--luu);
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+h1, h2, h3 {
+  font-family: "Space Grotesk", "Inter", system-ui, sans-serif;
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  margin: 0 0 0.5em;
+}
+h1 { font-size: clamp(2.6rem, 9vw, 6.2rem); }
+h2 { font-size: clamp(2rem, 6vw, 3.9rem); margin: 0; }
+h3 { font-size: 1.22rem; letter-spacing: -0.01em; line-height: 1.15; }
+p { margin: 0 0 1rem; }
+
+a { color: var(--oranz); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: var(--luu); }
+
+:focus-visible {
+  outline: 2px solid var(--oranz);
+  outline-offset: 4px;
+}
+
+.jata-vahele {
+  position: absolute;
+  left: -9999px;
+  background: var(--oranz);
+  color: #12130F;
+  padding: 0.8rem 1.2rem;
+  z-index: 90;
+  font-weight: 600;
+}
+.jata-vahele:focus { left: 0.5rem; top: 0.5rem; }
+
+.konteiner {
+  width: 100%;
+  max-width: var(--laius);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* mono silt */
+.silt, .kood, .koord {
+  font-family: "Space Mono", ui-monospace, monospace;
+  font-weight: 700;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--mint);
+  margin: 0 0 1rem;
+}
+.silt .tapp {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 0.6rem;
+  border-radius: 50%;
+  background: var(--oranz);
+  vertical-align: 0.05em;
+}
+html.js .silt .tapp { animation: pulss 2.6s ease-out infinite; }
+@keyframes pulss {
+  0% { box-shadow: 0 0 0 0 rgba(255, 122, 69, 0.55); }
+  70% { box-shadow: 0 0 0 12px rgba(255, 122, 69, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(255, 122, 69, 0); }
+}
+
+/* ---------- Päis ---------- */
+.pais {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  transition: background var(--kiirus) ease, border-color var(--kiirus) ease;
+  border-bottom: 1px solid transparent;
+}
+.pais.kitsam {
+  background: rgba(11, 31, 22, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom-color: var(--serv);
+}
+.riba {
+  max-width: var(--laius);
+  margin: 0 auto;
+  padding: 0.85rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: var(--luu);
+  text-decoration: none;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: -0.02em;
+  min-height: 44px;
+}
+.logo:hover .logo-mark { transform: rotate(90deg); }
+.logo-mark { flex: none; transition: transform 700ms cubic-bezier(0.2, 0.8, 0.2, 1); }
+
+.menuu-nupp {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 44px;
+  padding: 0.4rem 0.9rem;
+  background: transparent;
+  color: var(--luu);
+  border: 1px solid var(--serv-tugev);
+  border-radius: 999px;
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+.menuu-triip {
+  width: 16px;
+  height: 1.5px;
+  background: currentColor;
+  box-shadow: 0 -5px 0 currentColor, 0 5px 0 currentColor;
+}
+
+.menuu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+.menuu a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.3rem 0.85rem;
+  color: var(--hall);
+  text-decoration: none;
+  font-size: 0.95rem;
+  border-radius: 999px;
+  transition: color 250ms ease;
+}
+.menuu a:hover, .menuu a.aktiivne { color: var(--luu); }
+.menuu a.aktiivne { color: var(--oranz); }
+
+/* ---------- Nupud ---------- */
+.nupp {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0.8rem 1.7rem;
+  background: var(--oranz);
+  color: #12130F;
+  border: 1px solid var(--oranz);
+  border-radius: 999px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 250ms ease, background 250ms ease, color 250ms ease;
+}
+.nupp:hover {
+  transform: translateY(-2px);
+  background: #FF9268;
+  color: #12130F;
+}
+.nupp-vaike {
+  min-height: 40px;
+  padding: 0.35rem 1rem;
+  font-size: 0.92rem;
+}
+.nupp-teine {
+  background: transparent;
+  color: var(--luu);
+  border-color: var(--serv-tugev);
+}
+.nupp-teine:hover { background: rgba(237, 235, 227, 0.08); color: var(--luu); border-color: var(--luu); }
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  align-items: flex-end;
+  padding: 8rem 0 3.5rem;
+  margin-top: -78px;
+  overflow: hidden;
+  isolation: isolate;
+}
+.taust { position: absolute; inset: 0; z-index: -3; }
+.taust .slaid {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(1.02);
+  transition: opacity 1200ms ease, transform 9000ms linear;
+  filter: saturate(0.75) contrast(1.05);
+}
+.taust .slaid.aktiivne { opacity: 1; transform: scale(1.1); }
+
+.kate {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background:
+    linear-gradient(to top, var(--sysi) 4%, rgba(11, 31, 22, 0.55) 60%, rgba(11, 31, 22, 0.75) 100%),
+    linear-gradient(105deg, rgba(11, 31, 22, 0.96) 15%, rgba(11, 31, 22, 0.72) 55%, rgba(11, 31, 22, 0.5) 100%);
+}
+.jooned {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  opacity: 0.5;
+}
+.jooned path {
+  fill: none;
+  stroke: var(--mint);
+  stroke-width: 1;
+  opacity: 0.45;
+  stroke-dasharray: 6 10;
+}
+html.js .jooned path { animation: triiv 26s linear infinite; }
+html.js .jooned path:nth-child(2) { animation-duration: 34s; }
+html.js .jooned path:nth-child(3) { animation-duration: 42s; }
+html.js .jooned path:nth-child(4) { animation-duration: 30s; animation-direction: reverse; }
+@keyframes triiv {
+  from { stroke-dashoffset: 0; }
+  to { stroke-dashoffset: 320; }
+}
+
+.risti {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 400ms ease;
+}
+.risti.nahtav { opacity: 1; }
+.risti span {
+  position: absolute;
+  background: rgba(255, 122, 69, 0.45);
+}
+.risti-h { left: 0; right: 0; height: 1px; transform: translateY(var(--y, -100px)); }
+.risti-v { top: 0; bottom: 0; width: 1px; transform: translateX(var(--x, -100px)); }
+
+.hero-sisu {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: var(--laius);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+.hero h1 {
+  max-width: 14ch;
+  margin-bottom: 0.35em;
+  text-wrap: balance;
+}
+.hero h1 em {
+  font-style: normal;
+  color: var(--oranz);
+  position: relative;
+}
+.hero h1 em::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0.06em;
+  height: 3px;
+  background: var(--oranz);
+  opacity: 0.35;
+}
+.juht {
+  max-width: 46ch;
+  font-size: clamp(1.02rem, 2vw, 1.22rem);
+  color: var(--hall);
+}
+.hero-nupud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin: 2rem 0 2.4rem;
+}
+.koord {
+  margin: 0;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--serv);
+  color: var(--hall);
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  max-width: 46ch;
+}
+
+.slaidinupud {
+  position: absolute;
+  right: 1rem;
+  bottom: 2.6rem;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+.slaidinupp {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+.slaidinupp::after {
+  content: "";
+  width: 22px;
+  height: 2px;
+  background: var(--serv-tugev);
+  transition: background 300ms ease, width 300ms ease;
+}
+.slaidinupp[aria-current="true"]::after { background: var(--oranz); width: 34px; }
+
+/* ---------- Mõõdulint ---------- */
+.mootulint {
+  height: 22px;
+  background-image:
+    linear-gradient(to right, var(--serv-tugev) 1px, transparent 1px),
+    linear-gradient(to right, var(--serv) 1px, transparent 1px);
+  background-size: 120px 14px, 24px 8px;
+  background-position: left bottom, left bottom;
+  background-repeat: repeat-x;
+  border-bottom: 1px solid var(--serv);
+}
+
+/* ---------- Sektsioonid ---------- */
+.sektsioon { padding: var(--vahe) 0; }
+.pealkiri { margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+.pealkiri h2 { text-wrap: balance; }
+
+/* ilmumisanimatsioon */
+html.js .ilmu {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 700ms cubic-bezier(0.2, 0.8, 0.2, 1), transform 700ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+html.js .ilmu.nahtav { opacity: 1; transform: none; }
+
+/* ---------- Teenusekaardid ---------- */
+.kaardid {
+  display: grid;
+  gap: 1px;
+  background: var(--serv);
+  border: 1px solid var(--serv);
+}
+.kaart {
+  position: relative;
+  background: var(--sysi);
+  padding: clamp(1.6rem, 3vw, 2.4rem);
+  transition: background 350ms ease;
+  overflow: hidden;
+}
+.kaart::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--oranz);
+  transform: scaleY(0);
+  transform-origin: top;
+  transition: transform 450ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.kaart:hover { background: var(--pind); }
+.kaart:hover::before { transform: scaleY(1); }
+.kood {
+  color: var(--oranz);
+  margin-bottom: 2.2rem;
+  font-size: 0.7rem;
+}
+.kaart h3 { margin-bottom: 0.5rem; }
+.kaart p { margin: 0; color: var(--hall); font-size: 0.97rem; }
+
+.jarelmark {
+  margin: 2.5rem 0 0;
+  max-width: 52ch;
+  color: var(--hall);
+  font-size: 1.02rem;
+  padding-left: 1.2rem;
+  border-left: 2px solid var(--oranz);
+}
+
+/* ---------- Galerii ---------- */
+.galerii {
+  display: grid;
+  gap: 0.8rem;
+}
+.galerii figure {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  border-radius: var(--raadius);
+  background: var(--pind);
+}
+.galerii img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  transition: transform 900ms cubic-bezier(0.2, 0.8, 0.2, 1), filter 500ms ease;
+  filter: saturate(0.8);
+}
+.galerii figure:hover img { transform: scale(1.06); filter: saturate(1); }
+.galerii figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 2.5rem 1rem 0.9rem;
+  background: linear-gradient(to top, rgba(11, 31, 22, 0.92), rgba(11, 31, 22, 0));
+  color: var(--luu);
+  font-family: "Space Mono", ui-monospace, monospace;
+  font-weight: 700;
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.galerii .suur img { aspect-ratio: 16 / 10; }
+
+/* ---------- Sammud ---------- */
+.sammud {
+  list-style: none;
+  margin: 0 0 3rem;
+  padding: 0;
+  display: grid;
+  gap: 2rem;
+}
+.sammud li {
+  position: relative;
+  padding-top: 1.6rem;
+  border-top: 1px solid var(--serv);
+}
+.samm-nr {
+  position: absolute;
+  top: -0.2em;
+  right: 0;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: clamp(3.5rem, 8vw, 5.5rem);
+  line-height: 1;
+  color: transparent;
+  -webkit-text-stroke: 1px var(--serv-tugev);
+  pointer-events: none;
+}
+.sammud h3 { margin-bottom: 0.4rem; }
+.sammud p { margin: 0; color: var(--hall); font-size: 0.97rem; max-width: 32ch; }
+
+.tunnused {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+.tunnused li {
+  padding: 0.55rem 1.1rem;
+  border: 1px solid var(--serv-tugev);
+  border-radius: 999px;
+  color: var(--hall);
+  font-size: 0.92rem;
+}
+
+/* ---------- Kontakt ---------- */
+.kontakt-ruudustik { display: grid; gap: 2.5rem; }
+.suur-link {
+  display: block;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.4rem, 4vw, 2.4rem);
+  letter-spacing: -0.03em;
+  color: var(--luu);
+  text-decoration: none;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--serv);
+  word-break: break-word;
+  transition: color 250ms ease, padding-left 350ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.suur-link:hover { color: var(--oranz); padding-left: 0.6rem; }
+.saada-loend {
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: sl;
+  color: var(--hall);
+  font-size: 0.95rem;
+}
+.saada-loend li {
+  counter-increment: sl;
+  padding: 0.5rem 0 0.5rem 2.4rem;
+  position: relative;
+  border-bottom: 1px dashed var(--serv);
+}
+.saada-loend li::before {
+  content: "0" counter(sl);
+  position: absolute;
+  left: 0;
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-size: 0.72rem;
+  color: var(--mint);
+  top: 0.75rem;
+}
+
+.kontakt-vorm {
+  background: var(--pind);
+  border: 1px solid var(--serv);
+  border-radius: var(--raadius);
+  padding: clamp(1.3rem, 3vw, 2rem);
+}
+.valjapaar { display: grid; gap: 0.4rem; margin-bottom: 1.1rem; }
+.valjapaar label {
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-size: 0.66rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--mint);
+}
+.vorm input, .vorm textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.7rem 0.9rem;
+  background: var(--sysi);
+  color: var(--luu);
+  border: 1px solid var(--serv-tugev);
+  border-radius: var(--raadius);
+  font: inherit;
+  font-size: 1rem;
+  transition: border-color 250ms ease;
+}
+.vorm input:hover, .vorm textarea:hover { border-color: var(--hall); }
+.vorm textarea { resize: vertical; }
+.vorm input::placeholder, .vorm textarea::placeholder { color: #78907F; }
+.vorm-vihje { font-size: 0.85rem; color: var(--hall); margin: 0.9rem 0 0; }
+
+/* ---------- Jalus ---------- */
+.jalus {
+  border-top: 1px solid var(--serv);
+  padding: 2.5rem 0;
+  color: var(--hall);
+  font-size: 0.9rem;
+}
+.jalus p { margin: 0 0 0.3rem; }
+.jalus strong { color: var(--luu); }
+.jalus a { color: var(--hall); }
+.jalus a:hover { color: var(--oranz); }
+.jalus-aasta { margin-top: 1rem; font-size: 0.8rem; }
+.murrab { word-break: break-word; }
+
+/* ---------- Puuduv pilt ---------- */
+.pilt-puudub {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 220px;
+  padding: 1.5rem;
+  border: 1px dashed var(--oranz);
+  background-image: repeating-linear-gradient(45deg, var(--pind) 0 12px, var(--pind-hele) 12px 24px);
+  color: var(--luu);
+  font-family: "Space Mono", monospace;
+  font-size: 0.75rem;
+  word-break: break-word;
+}
+
+/* ---------- Lihtne leht ---------- */
+.lihtleht { padding: clamp(6rem, 14vw, 10rem) 0; }
+.lihtleht p { color: var(--hall); }
+
+/* ---------- Murdepunktid ---------- */
+@media (max-width: 767px) {
+  .menuu {
+    display: none;
+    width: 100%;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--serv);
+  }
+  .menuu.avatud { display: block; }
+  .menuu ul { flex-direction: column; align-items: stretch; }
+  .menuu a { justify-content: flex-start; }
+  .menuu-tel { margin-top: 0.6rem; }
+  .pais.avatud-menuu { background: var(--sysi); }
+  .slaidinupud { flex-direction: row; right: auto; left: 1rem; bottom: 1rem; }
+}
+
+@media (min-width: 768px) {
+  .menuu-nupp { display: none; }
+  .kaardid { grid-template-columns: repeat(2, 1fr); }
+  .galerii { grid-template-columns: repeat(2, 1fr); }
+  .galerii .suur { grid-column: span 2; }
+  .sammud { grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
+  .kontakt-ruudustik { grid-template-columns: 1.1fr 0.9fr; gap: 3rem; }
+  .jalus-sisu { display: grid; grid-template-columns: 1fr 1fr; }
+}
+
+@media (min-width: 1024px) {
+  body { font-size: 18px; }
+  .kaardid { grid-template-columns: repeat(3, 1fr); }
+  .galerii { grid-template-columns: repeat(4, 1fr); }
+  .hero { padding-bottom: 5rem; }
+}
+
+@media (min-width: 1440px) {
+  :root { --laius: 1320px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  html.js .ilmu { opacity: 1; transform: none; transition: none; }
+  .taust .slaid, .galerii img, .nupp, .suur-link, .kaart::before, .logo-mark { transition: none; }
+  .taust .slaid.aktiivne { transform: none; }
+  html.js .jooned path, html.js .silt .tapp { animation: none; }
+  .risti { display: none; }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+@media (hover: none) {
+  .risti { display: none; }
+}

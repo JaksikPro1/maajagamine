@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://maajagamine.ee/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://maajagamine.ee/pildid/katastripiiride-plaan-nummerdatud-piiripunktidega.webp</image:loc>
+      <image:title>Katastriüksuse piirid plaanil</image:title>
+      <image:caption>Katastriüksuse piirijoon ja nummerdatud piiripunktid aerofotol.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://maajagamine.ee/pildid/kinnistu-piirimark-betoonist-rohu-sees.webp</image:loc>
+      <image:title>Rohtu kasvanud betoonist piirimärk</image:title>
+      <image:caption>Vana piirimärk, mis tuli maastikul üles otsida.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://maajagamine.ee/pildid/gnss-mootevarras-ja-metallist-piirimark-metsaservas.webp</image:loc>
+      <image:title>Piirimärk metsaservas</image:title>
+      <image:caption>Metallist piirimärk, mille asukoht kontrolliti satelliitmõõdistusega.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://maajagamine.ee/pildid/tahhumeeter-statiivil-ehitusplatsil-moodistamas.webp</image:loc>
+      <image:title>Tahhümeeter ehitusplatsil</image:title>
+      <image:caption>Ehitusobjekti mõõdistamine tahhümeetriga.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://maajagamine.ee/pildid/geodeetiline-alusplaan-trassidega-teostusjoonis.webp</image:loc>
+      <image:title>Geodeetiline alusplaan</image:title>
+      <image:caption>Valmis joonis kõrgusarvude, trasside ja kaevudega.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://maajagamine.ee/pildid/maamootja-gnss-vastuvotjaga-tee-ehitusel.webp</image:loc>
+      <image:title>Mõõdistamine teeobjektil</image:title>
+      <image:caption>Maamõõtja GNSS-vastuvõtjaga tee-ehitusel.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://maajagamine.ee/pildid/moodistusstatiiv-talvisel-objektil-varava-juures.webp</image:loc>
+      <image:title>Mõõdistus talvisel objektil</image:title>
+      <image:caption>Mõõdistusstatiiv lumisel õuel värava kõrval.</image:caption>
+    </image:image>
+  </url>
+</urlset>
