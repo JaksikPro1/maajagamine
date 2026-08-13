@@ -32,7 +32,7 @@ pildifailist vektoriks tehtud, ehk see on nüüd terav igas suuruses ja kaalub
 |---|---|---|
 | `logo-maajagamine.svg` | statiiv koos kirjaga, luuvalge | päis ja 404 leht |
 | `favicon.svg` | ainult statiiv tumerohelisel ruudul | brauseri sakk |
-| `favicon.ico` | sama, 16, 32 ja 48 px | vanemad brauserid |
+| `favicon.ico` | 32 ja 48 px logo, 16 px lihtsustatud glüüf | brauseri sakk |
 | `apple-touch-icon.png` | sama, 180 px | iOS avaekraan |
 | `ikoon-192.png`, `ikoon-512.png` | sama | manifest |
 | `jagamispilt-maajagamine.jpg` | logo koos kaardi kontuuriga, 1200x630 | og:image |
@@ -41,6 +41,15 @@ Kaardi kontuur on jäetud ainult jagamispildile, sest päises oleks see paari
 halli kriipsuna nagunii nähtamatu ja lisaks 44 KB. Logo värv on failis sees
 (`fill="#EDEBE3"`). Kui tausta värv kunagi muutub, tuleb see väärtus
 `logo-maajagamine.svg` failis üle kirjutada.
+
+16 piksli peal muutuvad statiivi jalad nii peeneks, et logo läheb pudruks.
+Selle jaoks on `favicon.ico` sees eraldi lihtsustatud glüüf: instrumendi kast
+ja kolm paksu jalga. 32 ja 48 px kihid on päris logo.
+
+**Kui favicon ei muutu, on see peaaegu alati brauseri vahemälu.** Ikoonid
+jäävad vahemällu ka pärast Ctrl+F5 tegemist. Kontrolli inkognito-aknas või ava
+`https://domeen.ee/favicon.ico` otse aadressiribalt. Faviconi linkide lõpus on
+`?v=2`, mille abil saab vahemälu uuendada: pane järgmise muudatuse ajal `v=3`.
 
 Päises on logo 64 px kõrge, kerimisel kahaneb 46 px peale. Kõrgused on
 `stiil.css` reeglis `.logo-pilt`, päise kogukõrgus tuleb muutujast
